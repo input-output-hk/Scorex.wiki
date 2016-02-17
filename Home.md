@@ -9,3 +9,5 @@ Welcome to the Scorex wiki, the central place for communication between the comm
 [Cryptographic Primitives and Protocols](https://github.com/ScorexProject/Scorex-Lagonaki/wiki/Cryptography-Primitives-and-Protocols)
 
 [Scorex Lagonaki](https://github.com/ScorexProject/Scorex-Lagonaki/wiki/Scorex-Lagonaki)
+
+[Roadmap](https://github.com/ScorexProject/Scorex-Lagonaki/wiki/Roadmap)
