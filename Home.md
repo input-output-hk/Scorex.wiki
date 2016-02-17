@@ -4,4 +4,8 @@ Welcome to the Scorex wiki, the central place for communication between the comm
 
 [Consensus Layer](https://github.com/ScorexProject/Scorex-Lagonaki/wiki/Consensus-Layer)
 
+[Permacoin Implementation](https://github.com/ScorexProject/Scorex-Lagonaki/wiki/Permacoin-Implementation)
+
 [Cryptographic Primitives and Protocols](https://github.com/ScorexProject/Scorex-Lagonaki/wiki/Cryptography-Primitives-and-Protocols)
+
+[Scorex Lagonaki](https://github.com/ScorexProject/Scorex-Lagonaki/wiki/Scorex-Lagonaki)
