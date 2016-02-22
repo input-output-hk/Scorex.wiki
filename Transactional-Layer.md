@@ -22,7 +22,7 @@ A block has:
  
   - additional data: block structure version no etc
 
-[Block interface in Scorex](https://github.com/ScorexProject/Scorex-Lagonaki/blob/master/scorex-basics/src/main/scala/scorex/block/Block.scala) following this definition pretty well.
+[Block interface in Scorex](https://github.com/ScorexProject/Scorex-Lagonaki/blob/master/scorex-basics/src/main/scala/scorex/block/Block.scala#L31) following this definition pretty well.
 
 
 State & History
