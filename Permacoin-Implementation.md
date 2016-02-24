@@ -3,5 +3,5 @@
 How Permacoin Is Implemented
 ----------------------------
 
-All the Scala code implementing Permacoin is located within [scorex-perma/src/main/scala/scorex/perma/consensus folder](https://github.com/ScorexProject/Scorex-Lagonaki/tree/master/scorex-perma/src/main/scala/scorex/perma/consensus).
+All the Scala code implementing Permacoin is located within [scorex-perma/src/main/scala/scorex/perma/consensus folder](https://github.com/ScorexProject/Scorex-Lagonaki/tree/master/scorex-perma/src/main/scala/scorex/perma/consensus). Other parts of the module are describing storage, settings, API, network protocol additions. Functions are defined in [PermaConsensusModule.scala](https://github.com/ScorexProject/Scorex-Lagonaki/blob/master/scorex-perma/src/main/scala/scorex/perma/consensus/PermaConsensusModule.scala).
 
