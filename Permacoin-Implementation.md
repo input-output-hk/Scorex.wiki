@@ -1,1 +1,1 @@
-[EMPTY]
+[Permacoin whitepaper](http://cs.umd.edu/~amiller/permacoin.pdf) describes how to use non-interactive Proof-of-Retrievability scheme to build a consensus protocol for a blockchain-based system thus repurposing miners work for data preservation.
