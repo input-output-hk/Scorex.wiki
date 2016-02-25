@@ -26,6 +26,7 @@ Possible Attack Vectors and Open Problems
 -----------------------------------------
 
 1. While original paper suggests to use special hash-based FPS signature scheme to protect against work outsourcing, we use Ed25519. ECDSA could be a worse choice because of possible precomputation. Follow [the description of ECDSA from wikipedia](https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm) : The cost of signing is dominated by the single scalar multiplication, step 4, (x1,y1) = k * G. This step is entirely independent of the message being signed, and can therefore be precomputed. With Ed25519 we still have some open questions:  
+
 * amortize the cost of attempting very many scalar multiplications at once
 * store a larger and larger lookup table that facilitates signing
 * get a significant advantage doing scalar multiplication in hardware
