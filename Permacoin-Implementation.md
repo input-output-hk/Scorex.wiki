@@ -9,6 +9,10 @@ All the Scala code implementing Permacoin is located within [scorex-perma/src/ma
 
 2. Mining setup. 
 
+```BigInt(1, Hash(pubKey ++ BigInt(i).toByteArray)).mod(PermaConstants.n).toLong```
+
+
+
 Blake is used for hashing, Ed25519 for signing. 
 
 
