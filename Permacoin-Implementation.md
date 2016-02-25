@@ -26,10 +26,11 @@ Possible Attack Vectors and Open Problems
 -----------------------------------------
 
 1. While original paper suggests to use special hash-based FPS signature scheme to protect against work outsourcing, we use Ed25519. ECDSA could be a worse choice because of possible precomputation. Follow [the description of ECDSA from wikipedia](https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm) : The cost of signing is dominated by the single scalar multiplication, step 4, (x1,y1) = k * G. This step is entirely independent of the message being signed, and can therefore be precomputed. With Ed25519 we still have some open questions:  
-* amortize the cost of attempting very many scalar multiplications at once
-* store a larger and larger lookup table that facilitates signing
-* get a significant advantage doing scalar multiplication in hardware
-* selectively discard attempts after computing just the hash, in order to only actually do scalar multiplication on the "easy" solutions  
+    * amortize the cost of attempting very many scalar multiplications at once
+    * store a larger and larger lookup table that facilitates signing
+    * get a significant advantage doing scalar multiplication in hardware
+    * selectively discard attempts after computing just the hash, in order to only actually do scalar multiplication on the "easy" solutions  
+
 2. There is no a requirement for chunks to be unique in a subset. It gives a possibility for a miner to minimize storage costs by iterating over public keys to find a most compact subset.
 
 3. It is hard or maybe even impossible to find a subset size to throw not throw individual miners away and prevent big
