@@ -51,4 +51,4 @@ retargeting every 50 blocks
 
 Acknowledgement
 ---------------
-Permacoin Scorex module was implemented by [kushti](https://github.com/kushti) and [catena2w](https://github.com/catena2w). The original paper was done by [Andrew Miller](https://github.com/amiller), Ari Juels, Elaine Shi, Bryan Parno and Jonathan Katz. Special thanks to Andrew Miller for discussions on the paper. The development was sponsored by [IOHK](https://iohk.io/). 
+Permacoin Scorex module was implemented by [kushti](https://github.com/kushti) and [catena2w](https://github.com/catena2w). The original paper was done by [Andrew Miller](https://github.com/amiller), Ari Juels, Elaine Shi, Bryan Parno and Jonathan Katz. Special thanks to Andrew Miller for discussions on the paper. In particular, concerns around ECDSA/Ed25519 usage stated in "Possible Attack Vectors and Open Problems" section were raised by Andrew. The development was sponsored by [IOHK](https://iohk.io/). 
