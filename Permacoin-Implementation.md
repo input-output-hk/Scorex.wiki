@@ -48,3 +48,7 @@ initialTarget = 7998056171325776434104437152907813376728872407881581793920540837
 average delay between blocks = 15 seconds
 retargeting every 50 blocks
 ```
+
+Acknowledgement
+---------------
+Permacoin Scorex module was implemented by [kushti](https://github.com/kushti) and [catena2w](https://github.com/catena2w). The original paper was done by Andrew Miller, Ari Juels, Elaine Shi, Bryan Parno and Jonathan Katz. Special thanks to Andrew Miller for discussions on the paper. The development was sponsored by [IOHK](https://iohk.io/). 
