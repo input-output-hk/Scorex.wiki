@@ -7,9 +7,7 @@ All the Scala code implementing Permacoin is located within [scorex-perma/src/ma
 
 1. Trusted system setup. No maximum-distance-separable encoding has been implemented. So trusted dealer just breaks dataset into *n* chunks and then builds . A Merkle tree root hash is then hardcoded into a node settings.
 
-2. Mining setup. A miner chooses *l* chunk indexes to store by calculating *i*-th index as ```hash(pubKey ++ i) mod n```, or in form of Scala code: 
-
-```BigInt(1, Hash(pubKey ++ BigInt(i).toByteArray)).mod(PermaConstants.n).toLong```
+2. Mining setup. A miner chooses *l* chunk indexes to store by calculating *i*-th index as ```hash(pubKey ++ i) mod n```, or in form of Scala code: ```BigInt(1, Hash(pubKey ++ BigInt(i).toByteArray)).mod(PermaConstants.n).toLong```
 
 3. Ticket generation.
 
