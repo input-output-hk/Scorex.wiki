@@ -9,13 +9,16 @@ All the Scala code implementing Permacoin is located within [scorex-perma/src/ma
 
 2. Mining setup. A miner chooses *l* chunk indexes to store by calculating *i*-th index as ```hash(pubKey ++ i) mod n```, or in form of Scala code: ```BigInt(1, Hash(pubKey ++ BigInt(i).toByteArray)).mod(PermaConstants.n).toLong``` . Miner downloads chunks from the network. 
 
-3. Ticket generation. A ticket a result of one mining process iteration. It includes epoch-dependent *puz* value, iterable nonce value denoted as *s*, and *k* chunks of data along with Merkle proofs. Indexes of chunks and their order are depend on *s* and *puz* and so cannot be precomputed. Ticket is generated exactly as described in "Scratch-off" step of "Local-POR lottery", Scala code is [there](https://github.com/ScorexProject/Scorex-Lagonaki/blob/master/scorex-perma/src/main/scala/scorex/perma/consensus/PermaConsensusModule.scala#L176). 
+3. Ticket generation. A ticket a result of one mining process iteration. It includes epoch-dependent *puz* value, iterable nonce value denoted as *s*, and *k* chunks of data along with Merkle proofs. Indexes of chunks and their order are depend on *s* and *puz* and so cannot be precomputed. Ticket is generated exactly as described in "Scratch-off" step of "Local-POR lottery", Scala code is [there](https://github.com/ScorexProject/Scorex-Lagonaki/blob/master/scorex-perma/src/main/scala/scorex/perma/consensus/PermaConsensusModule.scala#L176). To calculate *puz* value, we take hash(lastBlockId) (and lastBlockId is a signature of all the last block bytes except of its signature). In our implementation *s* length is fixed and set to 32 bytes.
 
-4. Winning ticket determination.
+4. Winning ticket determination. This is missed in the original paper so we had to develop own solution. To generate a ticket, a miner signs *k* hashes, where a hash depends on a corresponding chunk, *puz*, public key and a previous signature. A generated signature is then used to determine an index of a next chunk to be included into ticket. We use all the *k* signatures to determine *ticket score* 
+
 
 5. Ticket validation. 
 
 6. Difficulty and retargeting. 
+
+7. Blockchain score.
 
 
 Blake is used for hashing, Ed25519 for signing. 
@@ -27,7 +30,6 @@ Possible Attack Vectors and Open Problems
 1. Ed25519 vs FPS. 
 
 2. 
-
 
 Testnet Constants
 -----------------
