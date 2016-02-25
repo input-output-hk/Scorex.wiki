@@ -5,9 +5,9 @@ How Permacoin Is Implemented
 
 All the Scala code implementing Permacoin is located within [scorex-perma/src/main/scala/scorex/perma/consensus folder](https://github.com/ScorexProject/Scorex-Lagonaki/tree/master/scorex-perma/src/main/scala/scorex/perma/consensus). Other parts of the module are describing storage, settings, API, network protocol additions. Functions are defined in [PermaConsensusModule.scala](https://github.com/ScorexProject/Scorex-Lagonaki/blob/master/scorex-perma/src/main/scala/scorex/perma/consensus/PermaConsensusModule.scala). An algorithm is based on "Local-POR lottery"(Fig. 2, p. 7 in the [paper](http://cs.umd.edu/~amiller/permacoin.pdf)) and works as follows:
 
-1. Trusted system setup. No maximum-distance-separable encoding has been implemented. So trusted dealer just breaks dataset into chunks and then builds . A Merkle tree root hash is then hardcoded into a node settings.
+1. Trusted system setup. No maximum-distance-separable encoding has been implemented. So trusted dealer just breaks dataset into *n* chunks and then builds . A Merkle tree root hash is then hardcoded into a node settings.
 
-2. Mining setup. 
+2. Mining setup. A miner chooses *l* chunk indexes to store by calculating *i*-th index as ```hash(pubKey ++ i) mod n```, or in form of Scala code: 
 
 ```BigInt(1, Hash(pubKey ++ BigInt(i).toByteArray)).mod(PermaConstants.n).toLong```
 
