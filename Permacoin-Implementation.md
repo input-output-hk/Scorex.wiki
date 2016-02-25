@@ -11,6 +11,12 @@ All the Scala code implementing Permacoin is located within [scorex-perma/src/ma
 
 ```BigInt(1, Hash(pubKey ++ BigInt(i).toByteArray)).mod(PermaConstants.n).toLong```
 
+3. Ticket generation.
+
+4. Winning ticket determination.
+
+5. Ticket validation. 
+
 
 
 Blake is used for hashing, Ed25519 for signing. 
@@ -23,3 +29,7 @@ Possible Attack Vectors and Open Problems
 Testnet Constants
 -----------------
 
+```
+n = 
+l =
+```
