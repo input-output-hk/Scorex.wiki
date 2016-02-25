@@ -17,7 +17,7 @@ All the Scala code implementing Permacoin is located within [scorex-perma/src/ma
 
 6. Difficulty and retargeting. Our Permacoin implementation has retargeting similar to Bitcoin, so each *T* blocks target changes to make average gap between blocks closer to planned one. The code for retargeting logic is [there](https://github.com/ScorexProject/Scorex-Lagonaki/blob/master/scorex-perma/src/main/scala/scorex/perma/consensus/PermaConsensusModule.scala#L204). Initial target is in each node settings. 
 
-7. Blockchain score. As well as Bitcoin after 0.1 we use not chain length, but a cumulative difficulty function. A score for a block having *currentTarget* is calculated as log2(initialTarget) - log2(target). Then blockchain score is a sum of all the scores of its blocks. The bigger score means the better chain.
+7. Blockchain score. As well as Bitcoin after 0.1 we use not chain length, but a cumulative difficulty function. A score for a block having *currentTarget* is calculated as log2(initialTarget) - log2(currentTarget). Then blockchain score is a sum of all the scores of its blocks. The bigger score means the better chain.
 
 We use Blake for hashing and Ed25519 for signing. 
 
@@ -25,9 +25,22 @@ We use Blake for hashing and Ed25519 for signing.
 Possible Attack Vectors and Open Problems
 -----------------------------------------
 
-1. Ed25519 vs FPS. 
+1. While original paper suggests to use special hash-based FPS signature scheme to protect against work outsourcing, we use Ed25519. 
 
-2. 
+ECDSA could be a worse choice because of possible precomputation. Follow [the description of ECDSA from wikipedia](https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm) : The cost of signing is dominated by the single scalar multiplication, step 4, (x1,y1) = k * G. This step is entirely independent of the message being signed, and can therefore be precomputed. With Ed25519 we still have some open questions: 
+
+a) amortize the cost of attempting very many scalar multiplications at once
+
+b) store a larger and larger lookup table that facilitates signing
+
+c) get a significant advantage doing scalar multiplication in hardware
+
+d) selectively discard attempts after computing just the hash, in order to only actually do scalar multiplication on the "easy" solutions
+
+2. There is no a requirement for chunks to be unique in a subset. It gives a possibility for a miner to minimize storage costs by iterating over public keys to find a most compact subset.
+
+3. It is hard or maybe even impossible to find a subset size to throw not throw individual miners away and prevent big
+players to store a subset in RAM at the same time. With a subset being stored fully in RAM, it is about computational work only then with an ability to parallelize it and build efficient special hardware. So we're getting back to Bitcoin-like centralization.
 
 Testnet Constants
 -----------------
