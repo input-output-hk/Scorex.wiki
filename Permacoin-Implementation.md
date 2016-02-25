@@ -30,7 +30,7 @@ Possible Attack Vectors and Open Problems
 * amortize the cost of attempting very many scalar multiplications at once
 * store a larger and larger lookup table that facilitates signing
 * get a significant advantage doing scalar multiplication in hardware
-* selectively discard attempts after computing just the hash, in order to only actually do scalar multiplication on the "easy" solutions
+* selectively discard attempts after computing just the hash, in order to only actually do scalar multiplication on the "easy" solutions  
 
 2. There is no a requirement for chunks to be unique in a subset. It gives a possibility for a miner to minimize storage costs by iterating over public keys to find a most compact subset.
 
