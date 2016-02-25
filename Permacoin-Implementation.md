@@ -7,14 +7,15 @@ All the Scala code implementing Permacoin is located within [scorex-perma/src/ma
 
 1. Trusted system setup. No maximum-distance-separable encoding has been implemented. So trusted dealer just breaks dataset into *n* chunks and then builds . A Merkle tree root hash is then hardcoded into a node settings.
 
-2. Mining setup. A miner chooses *l* chunk indexes to store by calculating *i*-th index as ```hash(pubKey ++ i) mod n```, or in form of Scala code: ```BigInt(1, Hash(pubKey ++ BigInt(i).toByteArray)).mod(PermaConstants.n).toLong```
+2. Mining setup. A miner chooses *l* chunk indexes to store by calculating *i*-th index as ```hash(pubKey ++ i) mod n```, or in form of Scala code: ```BigInt(1, Hash(pubKey ++ BigInt(i).toByteArray)).mod(PermaConstants.n).toLong``` . Miner downloads chunks from the network. 
 
-3. Ticket generation.
+3. Ticket generation. A ticket a result of one mining process iteration. It includes epoch-dependent *puz* value, iterable nonce value denoted as *s*, and *k* chunks of data along with Merkle proofs. Indexes of chunks and their order are depend on *s* and *puz* and so cannot be precomputed. Ticket is generated exactly as described in "Scratch-off" step of "Local-POR lottery", Scala code is [there](https://github.com/ScorexProject/Scorex-Lagonaki/blob/master/scorex-perma/src/main/scala/scorex/perma/consensus/PermaConsensusModule.scala#L176). 
 
 4. Winning ticket determination.
 
 5. Ticket validation. 
 
+6. Difficulty and retargeting. 
 
 
 Blake is used for hashing, Ed25519 for signing. 
@@ -23,6 +24,10 @@ Blake is used for hashing, Ed25519 for signing.
 Possible Attack Vectors and Open Problems
 -----------------------------------------
 
+1. Ed25519 vs FPS. 
+
+2. 
+
 
 Testnet Constants
 -----------------
@@ -30,4 +35,5 @@ Testnet Constants
 ```
 n = 
 l =
+k =
 ```
