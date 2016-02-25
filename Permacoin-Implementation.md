@@ -33,7 +33,11 @@ Testnet Constants
 -----------------
 
 ```
-n = 
-l =
-k =
+chunkSize = 1024 bytes
+n = 1048576
+l = 1024
+k = 2
+initialTarget = 7998056171325776434104437152907813376728872407881581793920540837651058889700
+average delay between blocks = 15 seconds
+retargeting every 50 blocks
 ```
