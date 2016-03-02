@@ -17,3 +17,5 @@ Scorex is modular blockchain framework. It's made by [IOHK](http://iohk.io) comp
 [Roadmap](https://github.com/ScorexProject/Scorex-Lagonaki/wiki/Roadmap)
 
 [How To Contribute](https://github.com/ScorexProject/Scorex-Lagonaki/wiki/How-To-Contribute)
+
+[Known Attacks](https://github.com/ScorexProject/Scorex-Lagonaki/wiki/Known-Attacks)
