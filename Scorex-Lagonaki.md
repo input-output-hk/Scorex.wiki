@@ -1,1 +1,1 @@
-Lagonaki is 
+Lagonaki is a release based on Scorex, Permacoin implementation for consensus and simplest transactional module
