@@ -1,9 +1,5 @@
 ## 1.2.1
 
-* Peers Persistence
+* Peers Persistence - peers will be stored into database and received from it after relaunch
 
-Peers will be stored into database and received from it after relaunch
-
-* Peers Blacklisting
-
-A peer will be immediately blacklisted for any rogue activity
+* Peers Blacklisting - a peer will be immediately blacklisted for any rogue activity
