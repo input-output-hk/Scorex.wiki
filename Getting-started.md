@@ -107,5 +107,5 @@ object MyApplication extends App {
 }
 ```
 
-Try it's API with swagger generated page at .
+Try it's API with swagger generated page, located at [http://host:port/swagger](http://host:port/swagger).
 
