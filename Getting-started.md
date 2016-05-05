@@ -49,7 +49,7 @@ class MyApplication(val settingsFilename: String) extends Application {
 
   // Your application config
   override val applicationName = "my cool application"
-  override val appVersion = "0.1.0"
+  override val appVersion = ApplicationVersion(0, 1, 0)
   override implicit lazy val settings = new Settings with TransactionSettings {
     override val filename: String = settingsFilename
   }
