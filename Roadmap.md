@@ -1,1 +1,0 @@
-Roadmap is available via [mail list](https://scorex-dev.groups.io/g/main/messages)
