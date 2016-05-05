@@ -1,5 +1,1 @@
-## 1.2.1
-
-* Peers Persistence - peers will be stored into database and received from it after relaunch
-
-* Peers Blacklisting - a peer will be immediately blacklisted for any rogue activity
+Roadmap is available via [mail list](https://scorex-dev.groups.io/g/main/messages)
