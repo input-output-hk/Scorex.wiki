@@ -46,4 +46,31 @@ To run your scorex application you should create json file with application sett
 | `perma`:`authDataStorage` | `authDataStorage.db` | Name of file to put authenticated permacoin data. File will be created in treeDir |
 
 
-## Recommended example
+## Settings example
+
+Typical json files with settings looks like
+
+```json
+{
+  "p2p": {
+    "bindAddress": "0.0.0.0",
+    "upnp": false,
+    "upnpGatewayTimeout": 7000,
+    "upnpDiscoverTimeout": 3000,
+    "port": 9084,
+    "knownPeers": [
+      "23.94.190.226:9185"
+    ],
+    "maxConnections": 10
+  },
+  "walletDir": "/tmp/scorex/wallet",
+  "dataDir": "/tmp/scorex/data",
+  "rpcPort": 9085,
+  "rpcAllowed": [],
+  "maxRollback": 100,
+  "blockGenerationDelay": 0,
+  "genesisTimestamp": 1460952000000,
+  "apiKeyHash": "GmVvcpx1BRUPDZiADbZ7a6zgQV3Sgj2GhNoEiTH9Drdx",
+  "cors": false
+}
+```
