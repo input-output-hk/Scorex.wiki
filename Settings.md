@@ -40,7 +40,7 @@ To run your scorex application you should create json file with application sett
 
 | Parameter        | Default value  | Description  |
 | ----------------- | ---------- |  ---------- | 
-| `perma`:`rootHash` | `13uSUANWHG7PaCac7i9QKDZriUNKXCi84UkS3ijGYTm1` | Base58-encoded root hash of Merkle tree with permacoin data. |
+| `perma`:`rootHash` | `13uSUANW...` | Base58-encoded root hash of Merkle tree with permacoin data. |
 | `perma`:`isTrustedDealer` | `false` | Set current node as trusted dealer |
 | `perma`:`treeDir` | required | Folder to keep permacoin data |
 | `perma`:`authDataStorage` | `authDataStorage.db` | Name of file to put authenticated permacoin data. File will be created in treeDir |
