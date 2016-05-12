@@ -6,6 +6,8 @@ Scorex is modular blockchain framework made for fast experiments and prototyping
 
 [Settings](https://github.com/ScorexProject/Scorex/wiki/Settings)
 
+[Security configuration](https://github.com/ScorexProject/Scorex/wiki/Security)
+
 [Overall Design](https://github.com/ScorexProject/Scorex-Lagonaki/wiki/Overall-Design)
 
 [Transactional Layer](https://github.com/ScorexProject/Scorex-Lagonaki/wiki/Transactional-Layer)
