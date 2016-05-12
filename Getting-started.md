@@ -28,6 +28,13 @@ For Maven projects add required modules to your <dependencies> like:
 	<version>1.2.5</version>
     </dependency>
 
+**Nightly builds**
+
+Unstable nightly Scorex snapshots are published to [Sonatype](https://oss.sonatype.org/content/repositories/snapshots/org/consensusresearch/). To use them add Sonatype snapshots repo to your resolvers.
+
+`resolvers += "SonaType snapshots" at "https://oss.sonatype.org/content/repositories/snapshots"`
+
+
 ## Running Scorex
 
 Compose your application with modules, provided by Scorex framework
@@ -108,4 +115,3 @@ object MyApplication extends App {
 ```
 
 Try it's API with swagger generated page, located at [http://host:port/swagger](http://host:port/swagger).
-
