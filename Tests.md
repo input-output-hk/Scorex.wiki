@@ -6,7 +6,9 @@ Tests are automatically started by our [continious integration server](http://23
 
 ## Code coverage
 
-TODO
+To build coverage report run `sbt clean coverage test` and build report for subproject you want like `sbt "project basics" "coverageReport"`.
+
+**TODO link to coverage**
 
 ## Writing Tests
 
