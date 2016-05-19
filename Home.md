@@ -1,6 +1,6 @@
 Welcome to the Scorex wiki!
 
-Scorex is modular blockchain framework made for fast experiments and prototyping. It is maintained by [IOHK](http://iohk.io) company, and published public domain license. 
+Scorex is modular blockchain framework made for fast experiments and prototyping. It is maintained by [IOHK](http://iohk.io) company, and published under public domain license. 
 
 [Getting started](https://github.com/ScorexProject/Scorex/wiki/Getting-started)
 
