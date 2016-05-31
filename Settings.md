@@ -34,7 +34,7 @@ To run your scorex application you should create json file with application sett
 | Parameter        | Default value  | Description  |
 | ----------------- | ---------- |  ---------- | 
 | `history` | `blockchain` | History type. Blockchain or blocktree (experimental) |
-| `max-rollback` | `100` | Maximum number of blocks to rollback |
+| `maxRollback` | `100` | Maximum number of blocks to rollback |
 
 ## Scorex-perma settings
 
