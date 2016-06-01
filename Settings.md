@@ -5,11 +5,13 @@ Network-wide settings are compiled with the source code and can be managed with 
 app {
   # Release name. Will be used by peers to identify the network
   release = "Lagonaki"
+
 }
 scorex {
-  # Full path to the main hash function. It should implement CryptographicHash interface. 
+  # Full path to the main hash function. It should implement CryptographicHash interface. You can find a lot of hash functions in [scrypto library](https://github.com/ScorexProject/scrypto).
   fastHash = "scorex.crypto.hash.Blake256"
-  # Full path to slow and most secure hash function. It should implement CryptographicHash interface. 
+
+  # Full path to slow and most secure hash function. It should implement CryptographicHash interface. You can find a lot of hash functions in [scrypto library](https://github.com/ScorexProject/scrypto).
   secureHash = "scorex.crypto.hash.ScorexHashChain"
 }
 ```
