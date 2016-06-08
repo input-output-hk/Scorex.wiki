@@ -23,7 +23,6 @@ To run your Scorex node you should create json file with application settings. M
 
 | Parameter        | Default value  | Description  |
 | ----------------- | ---------- |  ---------- | 
-| `nodeName` | Random string |  Name of the node|
 | `dataDir` | undefined | Optional folder to keep your data. When undefined, all the data is kept in memory |
 | `localOnly` | `false` | Node is only available locally |
 | `rpcAddress` | `0.0.0.0` | Bind address for remote procedure call |
@@ -39,6 +38,7 @@ To run your Scorex node you should create json file with application settings. M
 | `apiKeyHash` | undefined | Hash for API key. When undefined, RPC requests are allowed without any authentication |
 | `genesisTimestamp` | `1460952000000` | Timestamp for genesis block. |
 | `cors` | `false` | Allow API to called from another domain outside the domain from which the resource originated. |
+| `p2p`:`nodeName` | Random string |  Name of the node|
 | `p2p`:`bindAddress` | `127.0.0.1` | The socket address to bind to |
 | `p2p`:`port` | `9084` | Port of the socket address to bind to |
 | `p2p`:`maxConnections` | `20` | Maximum number of outgoing connections |
