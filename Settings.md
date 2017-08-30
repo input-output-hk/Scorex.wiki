@@ -31,7 +31,7 @@ To run your Scorex node you should create json file with application settings. M
 | `offlineGeneration` | `false` | Allow node to generate new blocks when it's offline |
 | `historySynchronizerTimeout` | `30` | Timeout in seconds for the history synchronizer to wait a response from remote nodes |
 | `blockGenerationDelay` | `1000` | Time in milliseconds for block generator to try to generate a new block |
-| `mininigThreads` | `1` | Number of threads for mining |
+| `miningThreads` | `1` | Number of threads for mining |
 | `walletDirOpt` | undefined | Optional folder to keep your wallet. When undefined, your wallet is kept in memory |
 | `walletPassword` | undefined | Password for your wallet. When undefined, you should pass it on application start |
 | `walletSeed` | undefined | Seed for your wallet to generate new accounts. When undefined, you should pass it on application start |
